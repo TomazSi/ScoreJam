@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ScoreJam"
-run/main_scene="uid://bbyj4x1k8aejd"
+run/main_scene="uid://fn221xk83osg"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 
 [dotnet]

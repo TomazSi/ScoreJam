@@ -12,6 +12,7 @@ func _ready():
 	spawn_ball()
 
 func spawn_ball():
+	print("spawn ball")
 	var ball = ball_scene.instantiate()
 	add_child(ball)
 
