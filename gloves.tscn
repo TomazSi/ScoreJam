@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://y0p1puced0q7"]
+
+[ext_resource type="Script" uid="uid://bxaidatdvmlt5" path="res://gloves.gd" id="1_2hg5u"]
+
+[sub_resource type="Gradient" id="Gradient_2hg5u"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_cqqhc"]
+gradient = SubResource("Gradient_2hg5u")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2hg5u"]
+radius = 45.1774
+
+[node name="Gloves" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_2hg5u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+texture = SubResource("GradientTexture2D_cqqhc")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_2hg5u")

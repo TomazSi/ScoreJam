@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://cuccytcqn0q6u"]
+
+[ext_resource type="Script" uid="uid://ccjy1lncfqqnd" path="res://ball.gd" id="1_x8fbi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x8fbi"]
+radius = 22.14
+
+[sub_resource type="Gradient" id="Gradient_x8fbi"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_41u45"]
+gradient = SubResource("Gradient_x8fbi")
+
+[node name="Ball" type="Area2D"]
+collision_layer = 2
+script = ExtResource("1_x8fbi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_x8fbi")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = SubResource("GradientTexture2D_41u45")
