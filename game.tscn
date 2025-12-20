@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dlwrcrjnaeloq" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://cuccytcqn0q6u" path="res://ball.tscn" id="2_e2o6t"]
 [ext_resource type="Texture2D" uid="uid://qps0tiswjulk" path="res://assets/bg_image.png" id="3_fc0e3"]
-[ext_resource type="PackedScene" uid="uid://y0p1puced0q7" path="res://gloves.tscn" id="3_feb5d"]
+[ext_resource type="PackedScene" uid="uid://de31etb3wipt6" path="res://gloves.tscn" id="3_feb5d"]
 [ext_resource type="Script" uid="uid://2mqtod2vkr7n" path="res://background.gd" id="4_7jktm"]
 
 [node name="game" type="Node2D"]
@@ -17,7 +17,6 @@ texture = ExtResource("3_fc0e3")
 script = ExtResource("4_7jktm")
 
 [node name="Gloves" parent="." instance=ExtResource("3_feb5d")]
-position = Vector2(3, 171)
 
 [node name="UI" type="CanvasLayer" parent="."]
 
