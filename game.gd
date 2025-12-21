@@ -4,6 +4,8 @@ extends Node2D
 
 @onready var score_label := $UI/Label
 @onready var gloves := $Gloves
+@onready var cam := $Camera2D
+@onready var kicker := $Kicker
 
 var saves := 0
 var goals := 0
@@ -18,12 +20,14 @@ func spawn_ball():
 	var ball = ball_scene.instantiate()
 	add_child(ball)
 
+	ball.kicked.connect(kicker.play_kick)
 	ball.saved.connect(_on_ball_saved)
 	ball.goal.connect(_on_ball_goal)
 
 func _on_ball_saved():
 	saves += 1
 	update_score()
+	camera_shake()
 	gloves.play_save()
 	respawn()
 
@@ -67,3 +71,11 @@ func game_over():
 		
 	get_tree().paused = false
 	get_tree().change_scene_to_file("res://game_over.tscn")
+
+func camera_shake():
+	var original_pos: Vector2 = cam.position
+	var tween := create_tween()
+
+	tween.tween_property(cam, "position", original_pos + Vector2(6, 0), 0.04)
+	tween.tween_property(cam, "position", original_pos + Vector2(-4, 2), 0.05)
+	tween.tween_property(cam, "position", original_pos, 0.06)

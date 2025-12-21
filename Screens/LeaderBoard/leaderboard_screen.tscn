@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://cduao35nkn72b"]
 
-[ext_resource type="Script" uid="uid://ci7mnr7hkseft" path="res://leaderboard_screen.gd" id="1_pj4ud"]
+[ext_resource type="Script" uid="uid://ci7mnr7hkseft" path="res://Screens/LeaderBoard/leaderboard_screen.gd" id="1_pj4ud"]
 
 [node name="LeaderboardScreen" type="Control"]
 layout_mode = 3

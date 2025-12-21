@@ -39,5 +39,5 @@ func play_save():
 	tween.tween_property(sprite, "scale", Vector2.ONE * 1.25, 0.08)
 	tween.tween_property(sprite, "scale", Vector2.ONE, 0.12)
 	
-	await get_tree().create_timer(0.5).timeout
+	await get_tree().create_timer(0.75).timeout
 	sprite.texture = idle_texture

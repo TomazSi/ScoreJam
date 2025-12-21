@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://de31etb3wipt6"]
 
-[ext_resource type="Script" uid="uid://bxaidatdvmlt5" path="res://gloves.gd" id="1_2hg5u"]
+[ext_resource type="Script" uid="uid://bxaidatdvmlt5" path="res://Gloves/gloves.gd" id="1_2hg5u"]
 [ext_resource type="Texture2D" uid="uid://bayn6cjtcg0iq" path="res://assets/GlovesIdle1.png" id="2_aep3c"]
 [ext_resource type="Texture2D" uid="uid://dkffulc4jkteh" path="res://assets/GlovesMain.png" id="2_cqqhc"]
 

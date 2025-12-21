@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://5b50fs2rexho"]
 
-[ext_resource type="Script" uid="uid://umq7um1r2g1f" path="res://pause_screen.gd" id="1_gkx8r"]
+[ext_resource type="Script" uid="uid://umq7um1r2g1f" path="res://Screens/PauseScreen/pause_screen.gd" id="1_gkx8r"]
 
 [node name="PauseScreen" type="Control"]
 layout_mode = 3

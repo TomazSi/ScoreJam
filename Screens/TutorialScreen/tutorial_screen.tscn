@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bro1y5dhsayd8"]
 
-[ext_resource type="Script" uid="uid://di3i6rciwel1t" path="res://tutorial_screen.gd" id="1_w2oki"]
+[ext_resource type="Script" uid="uid://di3i6rciwel1t" path="res://Screens/TutorialScreen/tutorial_screen.gd" id="1_w2oki"]
 
 [node name="TutorialScreen" type="Control"]
 layout_mode = 3

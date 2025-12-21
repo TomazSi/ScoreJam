@@ -2,15 +2,16 @@ extends Area2D
 
 signal saved
 signal goal
+signal kicked
 
-@export var flight_time := 0.7
+@export var flight_time := 0.6
 @export var windup_time := 0.9
 @export var start_scale := 0.15
 @export var end_scale := 1.9
 @export var spawn_offset_y := -30.0
 
 # minimalna razdalja za obrambo
-@export var min_save_distance := 70.0
+@export var min_save_distance := 60.0
 
 var start_pos: Vector2
 var target_pos: Vector2
@@ -20,6 +21,8 @@ var is_windup := true
 var distance_traveled := 0.0
 
 @onready var countdown_label: Label = $CountdownLabel
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+
 
 func _ready():
 	area_entered.connect(_on_area_entered)
@@ -46,7 +49,6 @@ func start_countdown():
 	for i in range(steps, 0, -1):
 		countdown_label.text = str(i)
 
-		# Barva samo za jasnost (brez animacij)
 		if i == 1:
 			countdown_label.modulate = Color.RED
 		elif i == 2:
@@ -54,7 +56,6 @@ func start_countdown():
 		else:
 			countdown_label.modulate = Color.WHITE
 
-		# Minimalen "pulse" – skoraj neopazen
 		countdown_label.scale = Vector2.ONE * 1.25
 		await get_tree().process_frame
 		countdown_label.scale = Vector2.ONE
@@ -62,8 +63,13 @@ func start_countdown():
 		await get_tree().create_timer(step_time).timeout
 
 	countdown_label.hide()
-	is_windup = false
+	emit_signal("kicked")
+	
+	await get_tree().create_timer(0.2).timeout
 
+	is_windup = false
+	sprite.play("spin")
+	
 
 func _process(delta):
 	if was_saved or is_windup:
@@ -80,7 +86,6 @@ func _process(delta):
 	# razdalja za check pri obrambi
 	distance_traveled = start_pos.distance_to(global_position)
 
-	# Ne-linearna rast velikosti simulira globino (perspektivo)
 	var scale_t := ease(t, 1.8)
 	scale = Vector2.ONE * lerp(start_scale, end_scale, scale_t)
 
@@ -113,5 +118,6 @@ func _on_area_entered(area: Area2D):
 		return
 
 	was_saved = true
+	sprite.stop()
 	emit_signal("saved")
 	queue_free()

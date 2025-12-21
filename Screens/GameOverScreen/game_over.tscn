@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://87bbwpgvinj5"]
 
-[ext_resource type="Script" uid="uid://yvrnc5dganvh" path="res://game_over.gd" id="1_y26ei"]
+[ext_resource type="Script" uid="uid://yvrnc5dganvh" path="res://Screens/GameOverScreen/game_over.gd" id="1_y26ei"]
 
 [node name="GameOver" type="Control"]
 process_mode = 3
@@ -35,6 +35,7 @@ text = "SCORE:"
 [node name="NameInputField" type="LineEdit" parent="CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
+placeholder_text = "Your name"
 alignment = 1
 max_length = 12
 

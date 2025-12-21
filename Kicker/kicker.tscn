@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://dkqrwferbse73"]
+
+[ext_resource type="Texture2D" uid="uid://dwlv48i0bsjvl" path="res://assets/Kicker2.png" id="1_63y23"]
+[ext_resource type="Script" uid="uid://chg77uwvrrvup" path="res://Kicker/kicker.gd" id="1_q18kq"]
+[ext_resource type="Texture2D" uid="uid://dwkbqfsfpvism" path="res://assets/Kicker1.png" id="2_q18kq"]
+[ext_resource type="Texture2D" uid="uid://blmv7hy41f0jk" path="res://assets/Kicker3.png" id="3_ioeku"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nxi0s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_63y23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_q18kq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_63y23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ioeku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_63y23")
+}],
+"loop": false,
+"name": &"Kicking",
+"speed": 10.0
+}]
+
+[node name="Kicker" type="Node2D"]
+script = ExtResource("1_q18kq")
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(2, -32)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_nxi0s")
+animation = &"Kicking"
