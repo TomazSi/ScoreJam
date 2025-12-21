@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bb6kdciun5gv5"
-path="res://.godot/imported/gloves.png-fbd17749bb74e736f1b59d820b8c0ead.ctex"
+uid="uid://bayn6cjtcg0iq"
+path="res://.godot/imported/GlovesIdle1.png-3e547b5260507cdffc0909f63ca4a8f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gloves.png"
-dest_files=["res://.godot/imported/gloves.png-fbd17749bb74e736f1b59d820b8c0ead.ctex"]
+source_file="res://assets/GlovesIdle1.png"
+dest_files=["res://.godot/imported/GlovesIdle1.png-3e547b5260507cdffc0909f63ca4a8f2.ctex"]
 
 [params]
 

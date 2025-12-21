@@ -7,6 +7,8 @@ extends Node2D
 var saves := 0
 var goals := 0
 
+const MAX_GOALS := 5
+
 func _ready():
 	update_score()
 	spawn_ball()
@@ -27,7 +29,11 @@ func _on_ball_saved():
 func _on_ball_goal():
 	goals += 1
 	update_score()
-	respawn()
+	
+	if goals >= 5:
+		game_over()
+	else:
+		respawn()
 
 func respawn():
 	await get_tree().create_timer(2.5).timeout
@@ -36,3 +42,25 @@ func respawn():
 func update_score():
 	# %d interpretira number
 	score_label.text = "Saves: %d   Goals: %d" % [saves, goals]
+	
+func _unhandled_input(event):
+	if event.is_action_pressed("ui_cancel"):
+		toggle_pause()
+
+
+func toggle_pause():
+	var pause_menu := $PauseScreen
+
+	if get_tree().paused:
+		get_tree().paused = false
+		pause_menu.hide()
+	else:
+		get_tree().paused = true
+		pause_menu.show()
+		
+func game_over():
+	GameState.saves = saves
+	GameState.goals = goals
+
+	get_tree().paused = false
+	get_tree().change_scene_to_file("res://game_over.tscn")

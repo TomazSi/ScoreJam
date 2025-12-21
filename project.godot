@@ -14,6 +14,10 @@ config/name="ScoreJam"
 run/main_scene="uid://fn221xk83osg"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 
+[autoload]
+
+GameState="*res://game_state.gd"
+
 [display]
 
 window/stretch/mode="canvas_items"

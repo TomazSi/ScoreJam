@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3 uid="uid://bro1y5dhsayd8"]
+
+[ext_resource type="Script" uid="uid://di3i6rciwel1t" path="res://tutorial_screen.gd" id="1_w2oki"]
+
+[node name="TutorialScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w2oki")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Instructions: "
+
+[node name="InstructionsLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "• Move the gloves with your mouse
+• Block the incoming balls
+• Each miss counts as a goal
+• Game ends after 5 goals
+
+Press ESC during the game to pause
+"
+
+[node name="BackButton" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Back To Menu"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/BackButton" to="." method="_on_back_button_pressed"]
