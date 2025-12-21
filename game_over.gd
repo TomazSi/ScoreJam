@@ -4,6 +4,7 @@ extends Control
 @onready var name_input := $CenterContainer/VBoxContainer/NameInputField
 
 func _ready():
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	score_label.text = "Saves: %d   Goals: %d" % [
 		GameState.saves,
 		GameState.goals

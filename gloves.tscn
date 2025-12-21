@@ -16,6 +16,7 @@ idle_texture = ExtResource("2_aep3c")
 save_texture = ExtResource("2_cqqhc")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_aep3c")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_pxuq5")

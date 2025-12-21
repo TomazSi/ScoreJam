@@ -3,6 +3,7 @@ extends Control
 @onready var entries := $CenterContainer/VBoxContainer/MarginContainer/ScrollContainer/Entries
 
 func _ready():
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	display_scores()
 
 func display_scores():

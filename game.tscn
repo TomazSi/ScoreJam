@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://bbyj4x1k8aejd"]
+[gd_scene load_steps=8 format=3 uid="uid://bbyj4x1k8aejd"]
 
 [ext_resource type="Script" uid="uid://dlwrcrjnaeloq" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://cuccytcqn0q6u" path="res://ball.tscn" id="2_e2o6t"]
@@ -7,9 +7,18 @@
 [ext_resource type="Script" uid="uid://2mqtod2vkr7n" path="res://background.gd" id="4_7jktm"]
 [ext_resource type="PackedScene" uid="uid://5b50fs2rexho" path="res://pause_screen.tscn" id="6_ryrav"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ryrav"]
+size = Vector2(1293, 551)
+
 [node name="game" type="Node2D"]
 script = ExtResource("1_feb5d")
 ball_scene = ExtResource("2_e2o6t")
+
+[node name="GoalArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GoalArea"]
+position = Vector2(-1.5, -25.5)
+shape = SubResource("RectangleShape2D_ryrav")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 
@@ -27,6 +36,8 @@ offset_bottom = 49.0
 theme_override_font_sizes/font_size = 22
 text = "Saves: 0
 Goals: 0"
+metadata/_edit_use_anchors_ = true
 
 [node name="PauseScreen" parent="." instance=ExtResource("6_ryrav")]
 process_mode = 3
+metadata/_edit_use_anchors_ = true

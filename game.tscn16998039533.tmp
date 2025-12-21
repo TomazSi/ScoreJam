@@ -1,0 +1,50 @@
+[gd_scene load_steps=8 format=3 uid="uid://bbyj4x1k8aejd"]
+
+[ext_resource type="Script" uid="uid://dlwrcrjnaeloq" path="res://game.gd" id="1_feb5d"]
+[ext_resource type="PackedScene" uid="uid://cuccytcqn0q6u" path="res://ball.tscn" id="2_e2o6t"]
+[ext_resource type="Texture2D" uid="uid://qps0tiswjulk" path="res://assets/bg_image.png" id="3_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://de31etb3wipt6" path="res://gloves.tscn" id="3_feb5d"]
+[ext_resource type="Script" uid="uid://2mqtod2vkr7n" path="res://background.gd" id="4_7jktm"]
+[ext_resource type="PackedScene" uid="uid://5b50fs2rexho" path="res://pause_screen.tscn" id="6_ryrav"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ryrav"]
+size = Vector2(1293, 551)
+
+[node name="game" type="Node2D"]
+script = ExtResource("1_feb5d")
+ball_scene = ExtResource("2_e2o6t")
+
+[node name="GoalArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GoalArea"]
+position = Vector2(-1.5, -25.5)
+shape = SubResource("RectangleShape2D_ryrav")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+
+[node name="Background" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("3_fc0e3")
+script = ExtResource("4_7jktm")
+
+[node name="Gloves" parent="." instance=ExtResource("3_feb5d")]
+visible = false
+goal_area_path = NodePath("../GoalArea/CollisionShape2D")
+
+[node name="UI" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Label" type="Label" parent="UI"]
+visible = false
+offset_right = 62.0
+offset_bottom = 49.0
+theme_override_font_sizes/font_size = 22
+text = "Saves: 0
+Goals: 0"
+metadata/_edit_use_anchors_ = true
+
+[node name="PauseScreen" parent="." instance=ExtResource("6_ryrav")]
+process_mode = 3
+visible = false
+metadata/_edit_use_anchors_ = true
