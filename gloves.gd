@@ -33,5 +33,11 @@ func _process(_delta):
 
 func play_save():
 	sprite.texture = save_texture
+	
+	# malo popne glovese ob sejvu
+	var tween := create_tween()
+	tween.tween_property(sprite, "scale", Vector2.ONE * 1.25, 0.08)
+	tween.tween_property(sprite, "scale", Vector2.ONE, 0.12)
+	
 	await get_tree().create_timer(0.5).timeout
 	sprite.texture = idle_texture
