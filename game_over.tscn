@@ -26,18 +26,21 @@ layout_mode = 2
 [node name="GameOverLabel" type="Label" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
 text = "GAME OVER"
+horizontal_alignment = 1
 
 [node name="ScoreLabel" type="Label" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
-text = "Score: "
+text = "SCORE:"
 
-[node name="RestartButton" type="Button" parent="CenterContainer/VBoxContainer"]
+[node name="NameInputField" type="LineEdit" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
-text = "Restart"
+alignment = 1
+max_length = 12
 
-[node name="MenuButton" type="Button" parent="CenterContainer/VBoxContainer"]
+[node name="SubmitButton" type="Button" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
-text = "Menu"
+text = "SAVE SCORE"
 
-[connection signal="pressed" from="CenterContainer/VBoxContainer/RestartButton" to="." method="_on_restart_button_pressed"]
-[connection signal="pressed" from="CenterContainer/VBoxContainer/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/SubmitButton" to="." method="_on_submit_button_pressed"]

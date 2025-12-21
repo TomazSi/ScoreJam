@@ -5,3 +5,7 @@ func _on_button_pressed() -> void:
 
 func _on_tutorial_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://tutorial_screen.tscn")
+
+
+func _on_leaderboard_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://leaderboard_screen.tscn")

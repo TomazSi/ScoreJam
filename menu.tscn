@@ -36,5 +36,10 @@ icon_alignment = 1
 layout_mode = 2
 text = "HOW TO PLAY"
 
+[node name="LeaderboardButton" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "LEADERBOARD"
+
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/TutorialButton" to="." method="_on_tutorial_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/LeaderboardButton" to="." method="_on_leaderboard_button_pressed"]

@@ -1,17 +1,21 @@
-[gd_scene load_steps=4 format=3 uid="uid://de31etb3wipt6"]
+[gd_scene load_steps=5 format=3 uid="uid://de31etb3wipt6"]
 
 [ext_resource type="Script" uid="uid://bxaidatdvmlt5" path="res://gloves.gd" id="1_2hg5u"]
+[ext_resource type="Texture2D" uid="uid://bayn6cjtcg0iq" path="res://assets/GlovesIdle1.png" id="2_aep3c"]
 [ext_resource type="Texture2D" uid="uid://dkffulc4jkteh" path="res://assets/GlovesMain.png" id="2_cqqhc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pxuq5"]
 size = Vector2(32, 32)
 
 [node name="Gloves" type="Area2D"]
+texture_filter = 1
+scale = Vector2(2, 2)
 collision_mask = 2
 script = ExtResource("1_2hg5u")
+idle_texture = ExtResource("2_aep3c")
+save_texture = ExtResource("2_cqqhc")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-texture = ExtResource("2_cqqhc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_pxuq5")

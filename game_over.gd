@@ -1,16 +1,20 @@
 extends Control
 
 @onready var score_label := $CenterContainer/VBoxContainer/ScoreLabel
+@onready var name_input := $CenterContainer/VBoxContainer/NameInputField
 
 func _ready():
 	score_label.text = "Saves: %d   Goals: %d" % [
 		GameState.saves,
 		GameState.goals
 	]
+	name_input.text_submitted.connect(_on_submit_button_pressed)
 
-func _on_restart_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://game.tscn")
-
-
-func _on_menu_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://menu.tscn")
+func _on_submit_button_pressed() -> void:
+	var name = name_input.text
+	if name	== "":
+		name = "Player 1"
+	LeaderboardData.save_score(
+		name, GameState.saves, GameState.goals
+	)
+	get_tree().change_scene_to_file("res://leaderboard_screen.tscn")

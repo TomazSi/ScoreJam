@@ -3,6 +3,7 @@ extends Node2D
 @export var ball_scene: PackedScene
 
 @onready var score_label := $UI/Label
+@onready var gloves := $Gloves
 
 var saves := 0
 var goals := 0
@@ -24,6 +25,7 @@ func spawn_ball():
 func _on_ball_saved():
 	saves += 1
 	update_score()
+	gloves.play_save()
 	respawn()
 
 func _on_ball_goal():
@@ -51,16 +53,18 @@ func _unhandled_input(event):
 func toggle_pause():
 	var pause_menu := $PauseScreen
 
+	# klice metode razreda in ne komponente v sceni
 	if get_tree().paused:
 		get_tree().paused = false
-		pause_menu.hide()
+		pause_menu.hide_pause()
 	else:
 		get_tree().paused = true
-		pause_menu.show()
+		pause_menu.show_pause()
+
 		
 func game_over():
 	GameState.saves = saves
 	GameState.goals = goals
-
+		
 	get_tree().paused = false
 	get_tree().change_scene_to_file("res://game_over.tscn")
