@@ -24,4 +24,4 @@ func _on_restart_pressed():
 func _on_menu_pressed():
 	get_tree().paused = false
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	get_tree().change_scene_to_file("res://menu.tscn")
+	get_tree().change_scene_to_file("res://Screens/MenuScreen/menu.tscn")

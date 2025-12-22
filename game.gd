@@ -70,7 +70,7 @@ func game_over():
 	GameState.goals = goals
 		
 	get_tree().paused = false
-	get_tree().change_scene_to_file("res://game_over.tscn")
+	get_tree().change_scene_to_file("res://Screens/GameOverScreen/game_over.tscn")
 
 func camera_shake():
 	var original_pos: Vector2 = cam.position

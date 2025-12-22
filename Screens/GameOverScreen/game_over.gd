@@ -18,4 +18,4 @@ func _on_submit_button_pressed() -> void:
 	LeaderboardData.save_score(
 		name, GameState.saves, GameState.goals
 	)
-	get_tree().change_scene_to_file("res://leaderboard_screen.tscn")
+	get_tree().change_scene_to_file("res://Screens/LeaderBoard/leaderboard_screen.tscn")
