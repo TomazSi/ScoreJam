@@ -1,15 +1,18 @@
-[gd_scene load_steps=9 format=3 uid="uid://bbyj4x1k8aejd"]
+[gd_scene load_steps=10 format=3 uid="uid://bbyj4x1k8aejd"]
 
 [ext_resource type="Script" uid="uid://dlwrcrjnaeloq" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://cuccytcqn0q6u" path="res://Ball/ball.tscn" id="2_e2o6t"]
 [ext_resource type="Texture2D" uid="uid://b7yjvqa24e425" path="res://assets/bg1.png" id="3_eow3j"]
 [ext_resource type="PackedScene" uid="uid://de31etb3wipt6" path="res://Gloves/gloves.tscn" id="3_feb5d"]
-[ext_resource type="Script" uid="uid://2mqtod2vkr7n" path="res://background.gd" id="4_7jktm"]
+[ext_resource type="Script" path="res://background.gd" id="4_7jktm"]
 [ext_resource type="PackedScene" uid="uid://dkqrwferbse73" path="res://Kicker/kicker.tscn" id="7_eow3j"]
 [ext_resource type="PackedScene" uid="uid://b18yvrr5lbbxh" path="res://Screens/PauseScreen/pause_screen2.tscn" id="7_j5wjh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ryrav"]
 size = Vector2(723, 446)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eow3j"]
+bg_color = Color(0, 0, 0, 0.25098)
 
 [node name="game" type="Node2D"]
 script = ExtResource("1_feb5d")
@@ -31,15 +34,28 @@ texture = ExtResource("3_eow3j")
 script = ExtResource("4_7jktm")
 
 [node name="Gloves" parent="." instance=ExtResource("3_feb5d")]
+z_index = 1
 
 [node name="UI" type="CanvasLayer" parent="."]
 
 [node name="Label" type="Label" parent="UI"]
-offset_right = 62.0
-offset_bottom = 49.0
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.529514
+anchor_bottom = 1.0
+offset_left = -573.0
+offset_top = -31.0
+offset_right = -429.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.419813, 0.419813, 0.419813, 1)
 theme_override_font_sizes/font_size = 22
-text = "Saves: 0
-Goals: 0"
+theme_override_styles/normal = SubResource("StyleBoxFlat_eow3j")
+text = "Saves: 0 Goals: 0"
+horizontal_alignment = 1
+vertical_alignment = 2
 metadata/_edit_use_anchors_ = true
 
 [node name="Kicker" parent="." instance=ExtResource("7_eow3j")]
