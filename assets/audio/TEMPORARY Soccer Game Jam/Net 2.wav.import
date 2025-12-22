@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://epxb0raxquq5"
+path="res://.godot/imported/Net 2.wav-10f65902b92b5364defa8f87f0a82145.sample"
+
+[deps]
+
+source_file="res://assets/audio/TEMPORARY Soccer Game Jam/Net 2.wav"
+dest_files=["res://.godot/imported/Net 2.wav-10f65902b92b5364defa8f87f0a82145.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

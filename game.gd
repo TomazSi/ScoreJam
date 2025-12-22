@@ -13,8 +13,10 @@ var goals := 0
 const MAX_GOALS := 5
 
 func _ready():
+	AudioManager.stop_music()
 	update_score()
 	spawn_ball()
+	
 
 func spawn_ball():
 	var ball = ball_scene.instantiate()

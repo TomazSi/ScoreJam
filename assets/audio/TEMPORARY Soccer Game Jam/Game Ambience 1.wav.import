@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://7vcrntbegnaj"
+path="res://.godot/imported/Game Ambience 1.wav-5d04fc7b193e52b783f057cc1519d455.sample"
+
+[deps]
+
+source_file="res://assets/audio/TEMPORARY Soccer Game Jam/Game Ambience 1.wav"
+dest_files=["res://.godot/imported/Game Ambience 1.wav-5d04fc7b193e52b783f057cc1519d455.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

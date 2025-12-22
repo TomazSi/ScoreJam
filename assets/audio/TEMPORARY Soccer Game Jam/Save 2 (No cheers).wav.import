@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://declos3yn4h8l"
+path="res://.godot/imported/Save 2 (No cheers).wav-deccd8aa60363ffa201b96ca3fdd758e.sample"
+
+[deps]
+
+source_file="res://assets/audio/TEMPORARY Soccer Game Jam/Save 2 (No cheers).wav"
+dest_files=["res://.godot/imported/Save 2 (No cheers).wav-deccd8aa60363ffa201b96ca3fdd758e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
