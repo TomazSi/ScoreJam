@@ -13,6 +13,7 @@ func _ready():
 
 	name_input.grab_focus()
 	name_input.text_submitted.connect(_on_name_submitted)
+	AudioManager.play_menu_music()
 
 func _on_name_submitted(text: String) -> void:
 	var name := text.strip_edges()

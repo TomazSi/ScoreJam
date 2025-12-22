@@ -7,6 +7,10 @@ func _ready():
 	sprite.frame = 0
 
 func play_kick():
+	AudioManager.play_kick()
+	get_tree().create_timer(0.1)
+
 	sprite.stop()
 	sprite.frame = 0
 	sprite.play("Kicking")
+	

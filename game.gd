@@ -27,8 +27,14 @@ func spawn_ball():
 	ball.goal.connect(_on_ball_goal)
 
 func _on_ball_saved():
+
 	saves += 1
 	update_score()
+	
+	if saves % 5 == 0 and saves != 0:
+		AudioManager.play_save_cheer()
+	else:
+		AudioManager.play_save()
 	camera_shake()
 	gloves.play_save()
 	respawn()
@@ -36,6 +42,11 @@ func _on_ball_saved():
 func _on_ball_goal():
 	goals += 1
 	update_score()
+	
+	if goals % 5 == 0:
+		AudioManager.play_goal_cheer()
+	else:
+		AudioManager.play_goal()
 	
 	if goals >= 5:
 		game_over()
