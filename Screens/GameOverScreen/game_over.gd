@@ -1,7 +1,7 @@
 extends Control
 
-@onready var score_label := $CenterContainer/VBoxContainer/ScoreLabel
-@onready var name_input := $CenterContainer/VBoxContainer/NameInputField
+@onready var score_label := $Center/Panel/Content/ScoreLabel
+@onready var name_input := $Center/Panel/Content/NameInputField
 
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)

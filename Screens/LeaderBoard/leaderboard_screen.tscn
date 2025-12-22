@@ -1,46 +1,40 @@
-[gd_scene load_steps=2 format=3 uid="uid://cduao35nkn72b"]
+[gd_scene load_steps=3 format=3 uid="uid://d3xlxp7lixdb3"]
 
 [ext_resource type="Script" uid="uid://ci7mnr7hkseft" path="res://Screens/LeaderBoard/leaderboard_screen.gd" id="1_pj4ud"]
+[ext_resource type="PackedScene" uid="uid://dqxv76rg7xsbl" path="res://ui/MenuBase.tscn" id="1_rhyj2"]
 
-[node name="LeaderboardScreen" type="Control"]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="MenuBase" instance=ExtResource("1_rhyj2")]
 script = ExtResource("1_pj4ud")
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="Content" parent="Center/Panel" index="0"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 0.0
+offset_bottom = 0.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
-layout_mode = 2
-
-[node name="LeaderboardLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+[node name="LeaderboardLabel" type="Label" parent="Center/Panel/Content" index="0"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "LEADERBOARD"
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="Center/Panel/Content" index="1"]
 layout_mode = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/VBoxContainer/MarginContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="Center/Panel/Content/MarginContainer" index="0"]
 custom_minimum_size = Vector2(400, 250)
 layout_mode = 2
 
-[node name="Entries" type="VBoxContainer" parent="CenterContainer/VBoxContainer/MarginContainer/ScrollContainer"]
+[node name="Entries" type="VBoxContainer" parent="Center/Panel/Content/MarginContainer/ScrollContainer" index="0"]
 layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="BackButton" type="Button" parent="CenterContainer/VBoxContainer"]
+[node name="BackButton" type="Button" parent="Center/Panel/Content" index="2"]
 layout_mode = 2
 text = "BACK"
 
-[connection signal="pressed" from="CenterContainer/VBoxContainer/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="Center/Panel/Content/BackButton" to="." method="_on_back_button_pressed"]
