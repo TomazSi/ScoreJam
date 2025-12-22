@@ -20,7 +20,6 @@ func save_score(name: String, saves: int, goals: int):
 		"saves": saves,
 		"goals": goals,
 	})
-	print(SAVE_PATH)
 	var file = FileAccess.open(SAVE_PATH, FileAccess.WRITE)
 	file.store_string(JSON.stringify(scores))
 	file.close()
