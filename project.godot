@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ScoreJam"
-run/main_scene="uid://fn221xk83osg"
+run/main_scene="uid://djiqyt5posw0m"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 
 [autoload]

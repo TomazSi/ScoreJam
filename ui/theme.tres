@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://c82conqmhmcks"]
+
+[ext_resource type="FontFile" uid="uid://w17c3wg32678" path="res://assets/font/Teko-Medium.ttf" id="1_rqugq"]
+
+[resource]
+default_font = ExtResource("1_rqugq")
+default_font_size = 18
+Button/colors/font_color = Color(1, 1, 1, 1)

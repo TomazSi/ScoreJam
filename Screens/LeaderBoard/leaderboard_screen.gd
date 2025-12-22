@@ -1,6 +1,6 @@
 extends Control
 
-@onready var entries := $CenterContainer/VBoxContainer/MarginContainer/ScrollContainer/Entries
+@onready var entries := $Center/Panel/Content/MarginContainer/ScrollContainer/Entries
 
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)

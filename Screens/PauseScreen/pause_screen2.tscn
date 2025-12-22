@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3 uid="uid://b18yvrr5lbbxh"]
+
+[ext_resource type="PackedScene" uid="uid://dqxv76rg7xsbl" path="res://ui/MenuBase.tscn" id="1_8msc0"]
+[ext_resource type="Script" uid="uid://umq7um1r2g1f" path="res://Screens/PauseScreen/pause_screen.gd" id="2_0brac"]
+
+[node name="PauseScreen" instance=ExtResource("1_8msc0")]
+z_index = 5
+script = ExtResource("2_0brac")
+
+[node name="Content" parent="Center/Panel" index="0"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -60.0
+offset_right = 0.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Center/Panel/Content" index="0"]
+layout_mode = 2
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="Center/Panel/Content" index="1"]
+process_mode = 3
+layout_mode = 2
+text = "Resume Game"
+
+[node name="Restart" type="Button" parent="Center/Panel/Content" index="2"]
+layout_mode = 2
+text = "Restart"
+
+[node name="Menu" type="Button" parent="Center/Panel/Content" index="3"]
+layout_mode = 2
+text = "Back to Menu"
+
+[connection signal="pressed" from="Center/Panel/Content/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Center/Panel/Content/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Center/Panel/Content/Menu" to="." method="_on_menu_pressed"]
