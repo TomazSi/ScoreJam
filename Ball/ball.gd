@@ -8,7 +8,7 @@ signal kicked
 @export var windup_time := 0.9
 @export var start_scale := 0.15
 @export var end_scale := 1.9
-@export var spawn_offset_y := -30.0
+@export var spawn_offset_y := -80.0
 
 # minimalna razdalja za obrambo
 @export var min_save_distance := 60.0
