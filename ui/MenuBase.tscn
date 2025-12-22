@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://dqxv76rg7xsbl"]
 
 [ext_resource type="Theme" uid="uid://c82conqmhmcks" path="res://ui/theme.tres" id="1_86gqk"]
-[ext_resource type="Texture2D" uid="uid://bpuwsmqi0n2hw" path="res://assets/menu-bg.jpg" id="2_eice3"]
+[ext_resource type="Texture2D" uid="uid://b4mhk1dnjx3dr" path="res://assets/bg-alt2.jpg" id="2_eice3"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_daa30"]
 content_margin_left = 24.0
@@ -24,17 +24,6 @@ grow_vertical = 2
 theme = ExtResource("1_86gqk")
 
 [node name="Background" type="TextureRect" parent="."]
-z_index = -10
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("2_eice3")
-expand_mode = 1
-
-[node name="Background2" type="TextureRect" parent="."]
 z_index = -10
 layout_mode = 1
 anchors_preset = 15
